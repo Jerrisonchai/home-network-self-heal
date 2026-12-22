@@ -1,0 +1,16 @@
+{
+  "gateway": "192.168.1.1",
+  "targets": ["8.8.8.8", "1.1.1.1"],
+  "dns_domain": "google.com",
+  "probe_interval_seconds": 60,
+  "ping_count": 4,
+  "consecutive_for_degraded": 3,
+  "alert_cooldown_seconds": 600,
+  "thresholds": {
+    "degraded_latency_ms": 150,
+    "down_latency_ms": 1000,
+    "degraded_loss_pct": 5,
+    "down_loss_pct": 100,
+    "degraded_dns_ms": 500
+  }
+}
